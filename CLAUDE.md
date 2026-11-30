@@ -4,7 +4,7 @@ Repo do DS da Viver de IA: site de referência (Vite + React) + library React in
 `@viverdeia/design-system` + plugin Claude Code + kit pra outras IAs + emails de produção.
 Dono: Rafael Milagre. Idioma do projeto: PT-BR (código, commits, docs).
 
-- Site: https://viver-de-ia-ds.vercel.app (Vercel ligada ao repo desde 28/out: **push no `main` publica sozinho**; outros branches viram preview)
+- Site: https://viver-de-ia-ds.vercel.app. Desde a transferência para `viverdeia-builder` (24/11/2026), o push no `main` **não publica sozinho**: a última publicação automática registrada foi em 18/11. Para publicar, use a linha de comando da Vercel a partir de uma cópia limpa: `vercel build --prod` e depois `vercel deploy --prebuilt --prod`.
 - Regras de marca (fonte canônica): `plugins/viver-de-ia/skills/viver-de-ia-design/SKILL.md`
 
 ## Comandos
