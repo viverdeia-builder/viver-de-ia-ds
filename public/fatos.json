@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-11",
   "fonte": "https://viverdeia.ai",
   "lideranca": [
     "Rafael Milagre · Fundador",
@@ -13,7 +13,7 @@
       "valor": 521,
       "frase": "521 cases reais de implementação de IA em empresas brasileiras",
       "fonte": "https://viverdeia.ai/cases",
-      "lido_em": "2026-12-02",
+      "lido_em": "2026-12-11",
       "desde": "2026-10-30",
       "status": "ok"
     },
@@ -23,7 +23,7 @@
       "valor": 153,
       "frase": "153 soluções de IA prontas para usar",
       "fonte": "https://viverdeia.ai/",
-      "lido_em": "2026-12-02",
+      "lido_em": "2026-12-11",
       "desde": "2026-12-02",
       "status": "ok"
     },
@@ -33,7 +33,7 @@
       "valor": 29,
       "frase": "29 setores já transformados com IA",
       "fonte": "https://viverdeia.ai/experiencia",
-      "lido_em": "2026-12-02",
+      "lido_em": "2026-12-11",
       "desde": "2026-10-30",
       "status": "ok"
     },
@@ -45,7 +45,7 @@
       "fonte": "https://viverdeia.ai/planos",
       "lido_em": "2026-12-02",
       "desde": "2026-10-30",
-      "status": "ok"
+      "status": "conferir"
     },
     {
       "id": "plano-pro",
@@ -55,7 +55,7 @@
       "fonte": "https://viverdeia.ai/planos",
       "lido_em": "2026-12-02",
       "desde": "2026-10-30",
-      "status": "ok"
+      "status": "conferir"
     },
     {
       "id": "plano-enterprise",
@@ -65,7 +65,7 @@
       "fonte": "https://viverdeia.ai/planos",
       "lido_em": "2026-12-02",
       "desde": "2026-10-30",
-      "status": "ok"
+      "status": "conferir"
     },
     {
       "id": "mentoria-grupo-pro",
@@ -75,7 +75,7 @@
       "fonte": "https://viverdeia.ai/planos",
       "lido_em": "2026-12-02",
       "desde": "2026-10-30",
-      "status": "ok"
+      "status": "conferir"
     },
     {
       "id": "mentoria-individual-enterprise",
@@ -83,7 +83,7 @@
       "valor": 1,
       "frase": "1 hora por mês de mentoria individual no plano Enterprise",
       "fonte": "https://viverdeia.ai/planos",
-      "lido_em": "2026-12-02",
+      "lido_em": "2026-12-11",
       "desde": "2026-10-30",
       "status": "ok"
     },
@@ -103,7 +103,7 @@
       "valor": "R$ 1 bilhão em receita e economia",
       "frase": "Meta: gerar R$ 1 bilhão em receita e economia para empresas com IA (é meta, não resultado)",
       "fonte": "https://viverdeia.ai/experiencia",
-      "lido_em": "2026-12-02",
+      "lido_em": "2026-12-11",
       "desde": "2026-10-30",
       "status": "ok"
     }
@@ -112,6 +112,10 @@
     "/experiencia diz 515 cases; /cases diz 521"
   ],
   "avisos": [
+    "plano-starter: não achei a frase em /planos — mantive o valor de 2026-12-02",
+    "plano-pro: não achei a frase em /planos — mantive o valor de 2026-12-02",
+    "plano-enterprise: não achei a frase em /planos — mantive o valor de 2026-12-02",
+    "mentoria-grupo-pro: não achei a frase em /planos — mantive o valor de 2026-12-02",
     "garantia: não achei a frase em /faq — mantive o valor de 2026-11-26"
   ]
 }
