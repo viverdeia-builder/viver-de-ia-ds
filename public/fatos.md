@@ -1,7 +1,7 @@
 # Fatos do negócio · Viver de IA
 
 Fonte única dos números que podem ir numa peça (post, anúncio, email, landing, deck).
-Lido automaticamente do site oficial (https://viverdeia.ai) todo dia · última mudança: **2026-12-11**.
+Lido automaticamente do site oficial (https://viverdeia.ai) todo dia · última mudança: **2026-12-12**.
 Versão sempre atual: https://viver-de-ia-ds.vercel.app/fatos.md
 
 **Regra:** número, preço, prazo, garantia ou condição comercial só se estiver nesta ficha
@@ -11,11 +11,11 @@ ou pergunte. Item marcado "conferir" não vai em peça até alguém confirmar.
 ## Fatos
 
 - **Cases reais de implementação** — 521 cases reais de implementação de IA em empresas brasileiras  
-  fonte: https://viverdeia.ai/cases · lido em 2026-12-11
-- **Soluções prontas na plataforma** — 153 soluções de IA prontas para usar  
-  fonte: https://viverdeia.ai/ · lido em 2026-12-11
+  fonte: https://viverdeia.ai/cases · lido em 2026-12-12
+- **Soluções prontas na plataforma** — 152 soluções de IA prontas para usar  
+  fonte: https://viverdeia.ai/ · lido em 2026-12-12
 - **Setores com implementação** — 29 setores já transformados com IA  
-  fonte: https://viverdeia.ai/experiencia · lido em 2026-12-11
+  fonte: https://viverdeia.ai/experiencia · lido em 2026-12-12
 - **Plano Starter** — Starter: R$ 2.580 por mês, em contratação anual · ⚠ conferir  
   fonte: https://viverdeia.ai/planos · lido em 2026-12-02
 - **Plano Pro** — Pro: R$ 3.780 por mês, em contratação anual · inclui mentoria em grupo · ⚠ conferir  
@@ -25,11 +25,11 @@ ou pergunte. Item marcado "conferir" não vai em peça até alguém confirmar.
 - **Mentoria em grupo no Pro** — 10 check-ins por mês de mentoria em grupo no plano Pro · ⚠ conferir  
   fonte: https://viverdeia.ai/planos · lido em 2026-12-02
 - **Mentoria individual no Enterprise** — 1 hora por mês de mentoria individual no plano Enterprise  
-  fonte: https://viverdeia.ai/planos · lido em 2026-12-11
+  fonte: https://viverdeia.ai/planos · lido em 2026-12-12
 - **Garantia** — Devolvemos 100% do investimento se, em 90 dias, sua empresa não tiver nem aumento de receita nem redução de custos operacionais. Para ter direito, é preciso cumprir três requisitos no mesmo prazo: concluir a trilha de onboarding, concluir 3 formações e implementar as 3 soluções escolhidas na adesão. Condições completas na cláusula 7 dos termos de uso. · ⚠ conferir  
   fonte: https://viverdeia.ai/faq · lido em 2026-11-26
 - **Meta pública (não é resultado)** — Meta: gerar R$ 1 bilhão em receita e economia para empresas com IA (é meta, não resultado)  
-  fonte: https://viverdeia.ai/experiencia · lido em 2026-12-11
+  fonte: https://viverdeia.ai/experiencia · lido em 2026-12-12
 
 ## Liderança (site oficial)
 
