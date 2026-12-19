@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-19",
   "fonte": "https://viverdeia.ai",
   "lideranca": [
     "Rafael Milagre · Fundador",
@@ -13,18 +13,18 @@
       "valor": 521,
       "frase": "521 cases reais de implementação de IA em empresas brasileiras",
       "fonte": "https://viverdeia.ai/cases",
-      "lido_em": "2026-12-12",
+      "lido_em": "2026-12-19",
       "desde": "2026-10-30",
       "status": "ok"
     },
     {
       "id": "solucoes",
       "rotulo": "Soluções prontas na plataforma",
-      "valor": 152,
-      "frase": "152 soluções de IA prontas para usar",
+      "valor": 151,
+      "frase": "151 soluções de IA prontas para usar",
       "fonte": "https://viverdeia.ai/",
-      "lido_em": "2026-12-12",
-      "desde": "2026-12-12",
+      "lido_em": "2026-12-19",
+      "desde": "2026-12-19",
       "status": "ok"
     },
     {
@@ -33,7 +33,7 @@
       "valor": 29,
       "frase": "29 setores já transformados com IA",
       "fonte": "https://viverdeia.ai/experiencia",
-      "lido_em": "2026-12-12",
+      "lido_em": "2026-12-19",
       "desde": "2026-10-30",
       "status": "ok"
     },
@@ -83,7 +83,7 @@
       "valor": 1,
       "frase": "1 hora por mês de mentoria individual no plano Enterprise",
       "fonte": "https://viverdeia.ai/planos",
-      "lido_em": "2026-12-12",
+      "lido_em": "2026-12-19",
       "desde": "2026-10-30",
       "status": "ok"
     },
@@ -103,7 +103,7 @@
       "valor": "R$ 1 bilhão em receita e economia",
       "frase": "Meta: gerar R$ 1 bilhão em receita e economia para empresas com IA (é meta, não resultado)",
       "fonte": "https://viverdeia.ai/experiencia",
-      "lido_em": "2026-12-12",
+      "lido_em": "2026-12-19",
       "desde": "2026-10-30",
       "status": "ok"
     }
