@@ -3,6 +3,7 @@ import {
   Type,
   Droplets,
   Image,
+  Users,
   Box,
   Grid3X3,
   Monitor,
@@ -69,6 +70,13 @@ export const navigation: NavGroup[] = [
       { label: 'Marcas', to: '/iconography/marks' },
       { label: 'Ícones', to: '/iconography/icons' },
       { label: 'Fotografia', to: '/iconography/photography' },
+    ],
+  },
+  {
+    label: 'Movimentos',
+    icon: Users,
+    items: [
+      { label: 'AI Solvers', to: '/ai-solvers' },
     ],
   },
   {

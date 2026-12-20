@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import DocsHeader from '../../components/docs/DocsHeader';
 import Section from '../../components/docs/Section';
 import wordmark from '../../assets/logos/VIVER_DE_IA_black.png';
@@ -35,13 +37,13 @@ export default function Brand() {
         eyebrow="Fundamentos · marca"
         title={
           <>
-            Três marcas, <em>uma assinatura</em>.
+            A marca e <em>suas assinaturas</em>.
           </>
         }
-        lede="O sistema da Viver de IA tem três marcas: o monograma VIA, o wordmark VIVER DE IA, e o app icon. Mais a marca do evento Leaders AI Conference. Todas compartilham o mesmo DNA — traços finos, geométricos, espaçamento generoso."
+        lede="O monograma VIA e o nome Viver de IA formam a assinatura principal. Leaders AI identifica a conferência. AI Solvers é a marca coletiva do movimento The Rise of Solvers, de Rafael Milagre."
       />
 
-      <Section title="Marcas oficiais" meta="PNG · preto e branco">
+      <Section title="Marcas oficiais" meta="PNG e SVG">
         <p>
           Use o <em>wordmark completo</em> sempre que houver espaço para respirar. Quando
           o espaço apertar, recuar para o <em>monograma VIA</em>. O <em>app icon</em> é
@@ -60,6 +62,17 @@ export default function Brand() {
               </div>
             </div>
           ))}
+          <Link to="/ai-solvers" viewTransition className="vds-brand-tile">
+            <div className="vds-brand-tile-img">
+              <img src="/ai-solvers/ai-solvers.svg" alt="" />
+            </div>
+            <div className="vds-brand-tile-meta">
+              <span className="vds-brand-tile-name">AI Solvers</span>
+              <span className="vds-brand-tile-desc">
+                Ver a identidade do coletivo <ArrowRight size={12} aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
         </div>
       </Section>
 

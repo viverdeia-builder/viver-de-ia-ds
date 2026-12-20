@@ -19,6 +19,14 @@ export interface SearchEntry {
    Match por path (to) — sobrescreve description e keywords.
    ============================================================ */
 const KEYWORD_OVERLAYS: Record<string, Pick<SearchEntry, 'description' | 'keywords'>> = {
+  '/ai-solvers': {
+    description: 'The Rise of Solvers, por Rafael Milagre',
+    keywords: [
+      'AI Solver', 'identidade profissional', 'manifesto', 'assinatura', 'inteligência artificial',
+      'O futuro pertence a quem resolve (with AI)', 'Quem usou de novo?',
+    ],
+  },
+
   // Foundations
   '/foundations/brand': {
     description: 'Identidade visual, logo, monograma',

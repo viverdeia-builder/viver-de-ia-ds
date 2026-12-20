@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Solvers · Editor de peças</title>
+<!-- {{LICENSE}} -->
+<style>
+@font-face{font-family:Geist;src:url(data:font/woff2;base64,{{FONT}}) format("woff2");font-weight:100 900}
+*{box-sizing:border-box}
+body{margin:0;font:400 16px/1.5 Geist,system-ui,sans-serif;background:#F7F8FA;color:#0A1F3B}
+main{display:grid;grid-template-columns:minmax(310px,380px) 1fr;min-height:100vh}
+aside{padding:clamp(24px,3vw,42px);background:white;border-right:1px solid #0A1F3B24}
+#brand{width:192px;display:block;margin-bottom:44px}
+h1{font-size:32px;font-weight:550;letter-spacing:-.04em;line-height:1.1;margin:0 0 25px}
+label{font-weight:500;display:block;margin:18px 0 6px}
+select,textarea,button{font:inherit;color:inherit;background:white;border:1px solid #0A1F3B40;border-radius:12px;padding:10px 12px;width:100%;display:block}
+textarea{resize:vertical;min-height:110px}
+button{cursor:pointer;margin-top:12px;font-weight:500;border-radius:50px}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #0A1F3B;outline-offset:3px}
+#save{background:#0A1F3B;color:white}
+#save:disabled{opacity:.6;cursor:default}
+p{font-size:14px;color:#4F596B}
+section{display:grid;place-items:center;padding:4vw;min-width:0}
+canvas{display:block;max-height:86vh;max-width:100%;width:auto;height:auto;box-shadow:0 6px 28px #0A1F3B14}
+@media(max-width:720px){main{grid-template-columns:1fr}#brand{margin-bottom:24px}section{padding:5vw}canvas{max-height:68vh}}
+</style>
+<main>
+<aside>
+<img id="brand" alt="AI Solvers" src="data:image/svg+xml;base64,{{BRAND}}">
+<h1>Crie a sua peça</h1>
+<label for="format">Formato</label>
+<select id="format"><option value="post">Post · 1080 × 1350</option><option value="story">Story · 1080 × 1920</option><option value="palco">Palco · 1920 × 1080</option></select>
+<label for="title">Título</label><textarea id="title" maxlength="120" rows="3"></textarea>
+<p id="info" role="status">Preparando o modelo…</p>
+<button id="save" disabled>Baixar PNG</button>
+<button id="clear">Restaurar título original</button>
+<p>A edição fica neste aparelho. Baixe a arte antes de fechar a página.</p>
+</aside>
+<section aria-label="Prévia"><canvas id="art" aria-label="Prévia da sua peça"></canvas></section>
+</main>
+<script>
+const models = {
+ post:{w:1080,h:1350,x:70,y:417,size:175,step:166,width:940,lines:2,text:'Quem usou\nde novo?',bg:'{{post}}'},
+ story:{w:1080,h:1920,x:70,y:726,size:175,step:166,width:940,lines:3,text:'O que você\nresolveu\ncom IA?',bg:'{{story}}'},
+ palco:{w:1920,h:1080,x:98,y:525,size:214,step:196,width:1040,lines:2,text:'The Rise\nof Solvers',bg:'{{palco}}'}
+};
+const el=id=>document.getElementById(id);
+const canvas=el('art'),ctx=canvas.getContext('2d'),title=el('title'),format=el('format'),save=el('save'),info=el('info');
+const drafts={};
+function draw(){
+ const m=models[format.value];
+ canvas.width=m.w;canvas.height=m.h;
+ ctx.drawImage(m.image,0,0);
+ const lines=title.value.trim().split('\n').map(value=>value.trim());
+ const invalid=!lines[0] || lines.length>m.lines || lines.some(s=>!s);
+ save.disabled=true;
+ if(invalid){info.textContent='Use de 1 a '+m.lines+' linhas de texto sem deixar linhas vazias.';return}
+ function face(size){ctx.font='550 '+size+'px Geist';ctx.letterSpacing=(-size*0.046)+'px'}
+ let size=m.size;
+ face(size);
+ while(size>Math.round(m.size*.43) && lines.some(s=>ctx.measureText(s).width>m.width)){face(--size)}
+ if(lines.some(s=>ctx.measureText(s).width>m.width)){info.textContent='Encurte o título ou divida a frase em até '+m.lines+' linhas.';return}
+ const step=size*m.step/m.size;
+ const y=m.y+(m.lines-1)*m.step/2-(lines.length-1)*step/2-(m.size-size)*.35;
+ ctx.fillStyle=format.value==='story'?'#FFFFFF':'#0A1F3B';
+ lines.forEach((s,i)=>ctx.fillText(s,m.x,y+i*step));
+ info.textContent='Use Enter para quebrar o título em até '+m.lines+' linhas.';
+ canvas.setAttribute('aria-label','Prévia. '+lines.join(' '));
+ save.disabled=false;
+}
+function select(){title.value=drafts[format.value]??models[format.value].text;draw()}
+async function start(){
+ await document.fonts.load('550 175px Geist');
+ await Promise.all(Object.values(models).map(async m=>{m.image=new Image();m.image.src='data:image/svg+xml;base64,'+m.bg;await m.image.decode()}));
+ title.oninput=()=>{drafts[format.value]=title.value;draw()};
+ format.onchange=select;
+ el('clear').onclick=()=>{delete drafts[format.value];select()};
+ save.onclick=()=>{const link=document.createElement('a');link.download='ai-solvers-'+format.value+'.png';link.href=canvas.toDataURL('image/png');link.click()};
+ select();
+}
+start().catch(()=>{info.textContent='Falha ao abrir o modelo. Tente um navegador atualizado.'});
+</script>
+</html>

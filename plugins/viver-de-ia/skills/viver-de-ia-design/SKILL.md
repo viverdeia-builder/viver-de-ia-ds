@@ -1,13 +1,13 @@
 ---
 name: viver-de-ia-design
-description: Use para gerar interfaces e artefatos da marca Viver de IA — mentoria + comunidade + Leaders AI Conference (PT-BR). Inclui design tokens (paleta RESTRITA navy-dominant + cinza secundário + coral só pra destrutivo · sem gold/amarelo/roxo/cyan em nenhum nível), assinatura liquid glass + atmosphere radial + spring physics, library React interna `@viverdeia/design-system` v0.6.1 (não publicada no npm · DS interno) (**46 componentes de UI + ThemeProvider** em src/lib · 46 API docs Radix-style), theming system 3-camadas (ThemeProvider + useTheme + createThemeOverride), Cmd+K indexado PT-BR/EN, starter interno `create-viverdeia-app` (só no repo), **sistema de email de produção à prova de bala** (14 templates react-email em emails/), brand book completo + cobertura email/social/paid ads/landing/commercial/editorial/event + patterns avançados (2FA, pricing comparison, error pages, billing). Use sempre que produzir landing, dashboard, app, plataforma de aluno, deck, mock, e-mail, post social, ad creative, ou qualquer artefato visual da marca.
+description: Use para criar ou revisar interfaces e peças da Viver de IA, AI Solvers, AI Solver, The Rise of Solvers e Leaders AI Conference em PT-BR. Inclui regras de marca, logos oficiais, voz editorial, paleta restrita navy, tipografia Geist, materiais de vidro, movimento e contraste nos temas claro e escuro. Aplique a landing pages, dashboards, apps, plataformas, apresentações, e-mails, conteúdo editorial e social, anúncios, materiais comerciais e de eventos. Inclui tokens, biblioteca React interna `@viverdeia/design-system`, ThemeProvider, exemplos de componentes e fluxos, templates react-email e kit para outras IAs.
 user-invocable: true
 ---
 
 # Viver de IA · Design System
 
 Reference site canônico: `viver-de-ia-ds` · `bun dev` → http://localhost:5173
-Repo público: https://github.com/rafaelmilagre7/viver-de-ia-ds · site vivo: https://viver-de-ia-ds.vercel.app
+Repo público: https://github.com/viverdeia-builder/viver-de-ia-ds · site vivo: https://viver-de-ia-ds.vercel.app
 Library: `@viverdeia/design-system` v0.6.1 (46 componentes de UI + ThemeProvider · ESM+CJS+types+CSS+tokens)
 Starter: `create-viverdeia-app` (scaffold Vite + React 19 + TS com ThemeProvider) · só roda dentro do repo do DS — não está no npm
 
@@ -506,9 +506,28 @@ Gera: `index.html` com anti-FOUC inline · `package.json` (React 19 + Vite 6 + T
 - **Personality** (`/foundations/personality`) — 7 atributos: Operador-experiente · Editorial · Denso · Sem guru-bro · Pragmático · Navy-protagonista · Número-sobre-adjetivo.
 - **Voice estendida** (`/foundations/voice-extended`) — contextos: marketing landing · email transacional · email editorial · comunidade · suporte 1:1 · paid ads · social orgânico · sales B2B. Cada um com do/don't.
 - **Microcopy de produto** (`/guidelines/microcopy` · `microcopy.md` nesta skill) — 65 frases canônicas pra erro, tela vazia, confirmação, sucesso, carregamento, onboarding, botão e ajuda de campo. Produto e email transacional falam **"você"** (nunca tu/teu/tua/contigo). Situação coberta = use a frase canônica.
-- **Logo usage** (`/foundations/logo-usage`) — clear space, min size, variants (white/dark/reverse/single-color), do/don't. Sempre `BrandLogo` component com `variant` prop.
+- **Logo usage** (`/foundations/logo-usage`) — clear space, min size, variants (white/dark/reverse/single-color), do/don't. Para a marca Viver de IA, use o componente `BrandLogo` com a prop `variant`.
 
-**REGRA INVIOLÁVEL DA LOGO:** a logo é SEMPRE o **lockup composto = monograma VIA + wordmark "VIVER DE IA" juntos**. ❌ NUNCA entregue só o wordmark "VIVER DE IA" solto (sem monograma) — é meio logo, não a marca. ❌ NUNCA desenhe o wordmark como texto estilizado; use os arquivos oficiais **em vetor** (`lockup-navy.svg` / `lockup-white.svg`; monograma `monogram-navy.svg` / `monogram-white.svg` — em `assets/logos/` desta skill, em `logos/` do kit ou em `https://viver-de-ia-ds.vercel.app/logos/…`) ou `<BrandLogo>` da library (SVG inline nítido — `variant` muda só a COR: `black` | `white` | `auto`; `monoOnly` pro monograma). PNG só se a ferramenta não aceitar SVG — **e-mail é sempre PNG** (`lockup-navy.png` / `lockup-white.png`, 720px de largura · o Gmail não renderiza SVG). ✅ Monograma sozinho só em espaço mínimo onde o wordmark não caberia legível: favicon, app/profile icon, canto de slide interior. **Leaders AI** (material de evento): arquivo branco (`leaders-ai-conference-logo.png`) sobre fundo escuro, navy (`leaders-ai-conference-logo-navy.png`) sobre fundo claro — não crie faixa navy só pra segurar a logo.
+**REGRA INVIOLÁVEL DA LOGO VIVER DE IA:** a logo é SEMPRE o **lockup composto = monograma VIA + wordmark "VIVER DE IA" juntos**. ❌ NUNCA entregue só o wordmark "VIVER DE IA" solto (sem monograma) — é meio logo, não a marca. ❌ NUNCA desenhe o wordmark como texto estilizado; use os arquivos oficiais **em vetor** (`lockup-navy.svg` / `lockup-white.svg`; monograma `monogram-navy.svg` / `monogram-white.svg` — em `assets/logos/` desta skill, em `logos/` do kit ou em `https://viver-de-ia-ds.vercel.app/logos/…`) ou `<BrandLogo>` da library (SVG inline nítido — `variant` muda só a COR: `black` | `white` | `auto`; `monoOnly` pro monograma). PNG só se a ferramenta não aceitar SVG — **e-mail é sempre PNG** (`lockup-navy.png` / `lockup-white.png`, 720px de largura · o Gmail não renderiza SVG). ✅ Monograma sozinho só em espaço mínimo onde o wordmark não caberia legível: favicon, app/profile icon, canto de slide interior. **Leaders AI** (material de evento): arquivo branco (`leaders-ai-conference-logo.png`) sobre fundo escuro, navy (`leaders-ai-conference-logo-navy.png`) sobre fundo claro — não crie faixa navy só pra segurar a logo.
+
+### AI Solvers
+
+**AI Solvers** é a marca coletiva. Use **AI Solver** ou **Solver** para uma pessoa. **The Rise of Solvers** é o movimento de Rafael Milagre. Você pode participar sem comprar um curso.
+
+- Preserve a assinatura **O futuro pertence a quem resolve (with AI)**, inclusive os parênteses.
+- Mostre o problema, a solução que entrou na rotina e o que mudou. Pergunte **Quem usou de novo?** Se só houve um teste, descreva o teste. Nunca invente métricas, certificações ou vagas.
+- Use Geist e os SVGs oficiais. Os dois caminhos do **S** formam um traçado visualmente contínuo com cortes em diagonal. Preserve as proporções. Nunca redesenhe o símbolo nem o substitua por uma letra digitada.
+
+| Aplicação | Arquivo em `ai-solvers/` |
+|---|---|
+| Marca coletiva | `ai-solvers.svg` |
+| Identificação de uma pessoa | `ai-solver.svg` |
+| Nome do movimento | `movimento.svg` |
+| Símbolo isolado | `simbolo.svg` |
+| Crédito pessoal de Rafael Milagre | `rafael-milagre.svg` |
+| Assinatura conjunta com a Viver de IA | `viver-de-ia.svg` |
+
+Use a versão navy em fundo claro e a versão branca em fundo navy. As variantes brancas terminam em `-branco.svg` e as pretas em `-preto.svg`. A pasta `ai-solvers/` do kit universal inclui os vetores, `tokens.json` e `guia.md`. As demais aplicações estão no [kit AI Solvers](https://viver-de-ia-ds.vercel.app/ai-solvers/ai-solvers.zip). Consulte a [construção e os exemplos de aplicação](https://viver-de-ia-ds.vercel.app/ai-solvers).
 
 ---
 
@@ -545,7 +564,7 @@ Mais o sub-agente **via-auditor** (auditoria autônoma antes de marcar pronto).
 
 **Modo 1 · Plugin Claude Code** — quem usa Claude Code instala o marketplace + plugin:
 ```
-/plugin marketplace add rafaelmilagre7/viver-de-ia-ds
+/plugin marketplace add viverdeia-builder/viver-de-ia-ds
 /plugin install viver-de-ia@viver-de-ia-ds
 ```
 Ganha os comandos `/via-*`, o sub-agente auditor e esta skill (carrega sozinha).

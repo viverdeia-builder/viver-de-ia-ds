@@ -42,6 +42,16 @@ A voz da Viver de IA é a de um operador experiente compartilhando o que funcion
 
 ## 2. Copy patterns
 
+### AI Solvers
+
+Use **AI Solvers** para o coletivo e **AI Solver** ou **Solver** para uma pessoa. **The Rise of Solvers** é o movimento de Rafael Milagre. Escreva a assinatura por inteiro, **O futuro pertence a quem resolve (with AI)**.
+
+Ao contar uma história, comece pela dificuldade de quem fazia o trabalho. Explique o que essa pessoa resolveu com IA. Para saber se a solução passou a fazer parte da rotina, pergunte **Quem usou de novo?** Se a pessoa só testou um protótipo, diga que foi um teste. Preserve essa diferença mesmo em títulos curtos.
+
+Você pode participar sem comprar um curso. Nunca invente métricas, certificações ou vagas.
+
+Use Geist e o [kit AI Solvers](https://viver-de-ia-ds.vercel.app/ai-solvers/ai-solvers.zip). Escolha o SVG navy sobre fundo claro ou a versão `-branco.svg` sobre navy. Para a versão preta, use o arquivo `-preto.svg`. Os dois caminhos do S formam um traçado visualmente contínuo com cortes em diagonal. Preserve o desenho original. Confira a [construção e os exemplos de aplicação](https://viver-de-ia-ds.vercel.app/ai-solvers).
+
 ### Headlines de case
 
 Padrão: **`<Empresa>: <outcome com métrica>`**.

@@ -13,6 +13,7 @@
  *   /system-prompts/            sub-prompts por contexto
  *   /tokens/                    tokens.json + tokens.css + style.css
  *   /logos/                     logo oficial em SVG + PNGs renomeados
+ *   /ai-solvers/                marcas em SVG, guia e tokens de AI Solvers
  *   /examples/                  HTML specimens prontos
  *
  * Run: bun run build:kit
@@ -88,7 +89,8 @@ ln -s viver-de-ia-ds/plugins/viver-de-ia ~/.claude/plugins/
 │   ├── tokens.json          ← machine-readable
 │   ├── tokens.css           ← CSS variables
 │   └── style.css            ← CSS completo da library (quando lib foi buildada)
-├── logos/                   ← logo oficial em vetor (use estes) + PNGs legados
+├── ai-solvers/              ← SVGs de AI Solvers e The Rise of Solvers, guia.md e tokens.json
+├── logos/                   ← logo Viver de IA em vetor + PNGs legados
 │   ├── lockup-navy.svg      ← logo completo · fundo claro
 │   ├── lockup-white.svg     ← logo completo · fundo escuro
 │   ├── monogram-navy.svg    ← só o monograma (favicon, canto de slide)
@@ -121,7 +123,8 @@ ln -s viver-de-ia-ds/plugins/viver-de-ia ~/.claude/plugins/
 4. **Voz editorial** · operador-experiente · número ou citação · sem clichê IA · números do negócio (cases, soluções, setores, preços, planos, mentoria, garantia, liderança) só da ficha de fatos: leia https://viver-de-ia-ds.vercel.app/fatos.md (sempre atual); sem acesso à internet, use o \`fatos.md\` deste kit e cite a data dele · use a frase pronta · o que não está na ficha (números de casos individuais, conversas da Nina, alunos formados, vagas, datas, locais, depoimentos) só com dado fornecido por quem pediu · fora isso, nunca invente preço, nº de alunos/vagas, garantia, prazo de devolução, termos de contrato, condição de pagamento, política, data ou local (pergunte ou use \`R$ [valor]\` / \`[N] alunos\` / \`[condições da garantia]\` / \`[prazo de devolução]\` / \`[data]\` / \`[local]\`)
 5. **Sparkles banido** · usar Compass · Award · Crown · Layers · MessageCircle
 6. **Light-first** · fundo claro (branco/off-white) é o padrão de tudo · navy é cor da marca, não do fundo
-7. **Logo = lockup** · monograma + wordmark SEMPRE juntos (\`logos/lockup-*.svg\` em vetor, nunca redesenhar nem usar o wordmark solto) · monograma sozinho só em espaço mínimo (favicon, app/profile icon, canto de slide) · versão navy sobre claro, branca só sobre navy · e-mail usa \`logos/lockup-navy.png\` (o Gmail não renderiza SVG)
+7. **Logo Viver de IA** · monograma + wordmark SEMPRE juntos (\`logos/lockup-*.svg\` em vetor, nunca redesenhar nem usar o wordmark solto) · monograma sozinho só em espaço mínimo (favicon, app/profile icon, canto de slide) · versão navy sobre claro, branca só sobre navy · e-mail usa \`logos/lockup-navy.png\` (o Gmail não renderiza SVG)
+8. **AI Solvers** · use os SVGs oficiais da pasta \`ai-solvers/\`. Consulte \`ai-solvers/guia.md\` para escolher a versão da marca.
 
 ## Reference site canônico
 
@@ -193,6 +196,18 @@ for (const [src, dst] of Object.entries(logoMap)) {
   }
 }
 console.log(`  wrote logos/ (${copiedLogos} files)`);
+
+// Apenas os vetores e as instruções da raiz. O pacote completo fica no site.
+const solversSrc = resolve(root, 'public/ai-solvers');
+const solversOut = resolve(out, 'ai-solvers');
+mkdirSync(solversOut, { recursive: true });
+const solverFiles = readdirSync(solversSrc, { withFileTypes: true })
+  .filter((entry) => entry.isFile() && !entry.name.startsWith('.') && entry.name.endsWith('.svg'))
+  .map((entry) => entry.name);
+for (const name of [...solverFiles, 'guia.md', 'tokens.json']) {
+  copyFileSync(resolve(solversSrc, name), resolve(solversOut, name));
+}
+console.log(`  wrote ai-solvers/ (${solverFiles.length} SVGs + guia.md + tokens.json)`);
 
 // ---------- 3b. Fonts (Geist · self-hosted · OFL/MIT) ----------
 const fontSrc = resolve(root, 'src/assets/fonts');

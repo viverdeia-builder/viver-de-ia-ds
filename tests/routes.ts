@@ -22,6 +22,7 @@ export const routes: Route[] = [
   { path: '/', slug: 'home', settleMs: 200 },
   { path: '/manifesto', settleMs: 100 },
   { path: '/ai', slug: 'ai' },
+  { path: '/ai-solvers' },
 
   // Foundations
   { path: '/foundations/brand' },

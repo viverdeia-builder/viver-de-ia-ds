@@ -6,6 +6,12 @@ Padrão: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · Versiona
 
 ## [Não lançado]
 
+### AI Solvers · plugin 1.15.0
+
+- Nova página em `/ai-solvers` no menu Movimentos, na busca e em Fundamentos › Marca. Seis assinaturas com prévia em três cores, regras de uso, voz, tipografia, movimento com preferência por movimento reduzido e sete aplicações.
+- Kit de AI Solvers com SVGs, PNGs, guia, tokens e editor offline de post, story e palco. Para atualizar o ZIP e o editor depois de alterar a arte, use `python3 scripts/build-solvers.py`. Os três SVGs editáveis identificam o título pelo grupo `titulo`.
+- O kit universal, o plugin, o comando `/via-brand` e as instruções para outras IAs passam a distinguir AI Solver, AI Solvers e The Rise of Solvers.
+
 ### Limpeza de dado real (27/nov · plugin 1.14.1)
 
 - Exemplos do site sem dado real: e-mail, arquivo, endereços de API e de auditoria viram fictícios (`suaempresa.com.br`); números de receita do FP&A, da página de dados e dos gráficos viram dados de exemplo inventados, com totais, atingimentos e variações fechando.

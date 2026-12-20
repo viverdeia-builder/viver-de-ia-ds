@@ -1,5 +1,5 @@
 ---
-description: Aplica brand book Viver de IA · logo correta por contexto · voice estendida por canal · personality 7 atributos.
+description: Aplica as identidades de Viver de IA e AI Solvers, com logos por contexto, voz por canal e personalidade da marca.
 ---
 
 # /via-brand · brand book + logo + voice estendida
@@ -10,12 +10,23 @@ O usuário fez pergunta sobre brand em `$ARGUMENTS`. Identifica o tipo:
 
 | Pergunta | Use seção |
 |---|---|
+| A peça é de AI Solvers, AI Solver ou The Rise of Solvers? | `AI Solvers` |
 | Qual logo usar em X? | `Logo usage por contexto` |
 | Qual voz pra Y? | `Voice estendida por contexto` |
 | Como é a personalidade? | `7 atributos personality` |
 | Tem mission/vision? | `Brand story` |
 
-## Logo usage · qual logo em qual contexto
+## AI Solvers
+
+**AI Solvers** identifica o coletivo. Use **AI Solver** ou **Solver** para uma pessoa. **The Rise of Solvers** é o movimento de Rafael Milagre. Preserve a assinatura **O futuro pertence a quem resolve (with AI)**.
+
+Mostre o problema e o que a pessoa resolveu com IA. Para verificar o uso na rotina, pergunte **Quem usou de novo?** Você pode participar sem comprar um curso. Nunca invente métricas, certificações ou vagas.
+
+Use Geist e os vetores oficiais da pasta `ai-solvers/` do kit universal ou do [kit AI Solvers](https://viver-de-ia-ds.vercel.app/ai-solvers/ai-solvers.zip). Escolha `ai-solvers.svg` para a marca coletiva, `ai-solver.svg` para a pessoa, `movimento.svg` para o movimento e `simbolo.svg` para o S isolado. Os dois caminhos do S formam um traçado visualmente contínuo com cortes em diagonal. Não redesenhe o símbolo.
+
+Use navy sobre fundo claro e a versão `-branco.svg` sobre navy. Para a versão preta, use `-preto.svg`. Siga os [exemplos de construção e aplicação](https://viver-de-ia-ds.vercel.app/ai-solvers) para escolher a composição.
+
+## Logo usage · Viver de IA por contexto
 
 | Contexto | Logo correta |
 |---|---|

@@ -13,6 +13,7 @@ import RouteLoader from './components/RouteLoader';
 // Hero
 const Manifesto = lazy(() => import('./pages/Manifesto'));
 const Distribute = lazy(() => import('./pages/Distribute'));
+const AiSolvers = lazy(() => import('./pages/AiSolvers'));
 
 // Foundations
 const Brand = lazy(() => import('./pages/foundations/Brand'));
@@ -208,6 +209,7 @@ export default function App() {
       <Routes>
         <Route path="manifesto" element={<Manifesto />} />
         <Route path="ai" element={<Distribute />} />
+        <Route path="ai-solvers" element={<AiSolvers />} />
 
         <Route path="foundations">
           <Route path="brand" element={<Brand />} />

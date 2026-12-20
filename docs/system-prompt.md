@@ -412,7 +412,7 @@ Substituições por contexto:
 
 ## 9. Logo correta por contexto
 
-**REGRA INVIOLÁVEL — a logo é SEMPRE o lockup composto: monograma VIA + wordmark "VIVER DE IA" juntos.**
+**REGRA INVIOLÁVEL — a logo Viver de IA é SEMPRE o lockup composto: monograma VIA + wordmark "VIVER DE IA" juntos.**
 ❌ **NUNCA** entregue só o wordmark "VIVER DE IA" solto (sem o monograma) — não é a logo da marca, é meio logo.
 ❌ **NUNCA** desenhe/recrie o wordmark como texto estilizado. Use os arquivos oficiais em vetor (`lockup-navy.svg` / `lockup-white.svg` / `monogram-navy.svg` / `monogram-white.svg` — em `logos/` do kit ou `https://viver-de-ia-ds.vercel.app/logos/…`), ou o componente `<BrandLogo>` da library (SVG inline nítido · só varia a cor: `black` | `white` | `auto` · `monoOnly` pro monograma). PNG só se a ferramenta não aceitar SVG — **e-mail é sempre PNG** (`lockup-navy.png` / `lockup-white.png`, 720px de largura · o Gmail não renderiza SVG).
 ✅ Monograma **sozinho** é permitido só nos casos de espaço mínimo listados abaixo (favicon, canto de slide, app/profile icon), onde o wordmark não caberia legível.
@@ -431,11 +431,31 @@ Substituições por contexto:
 | Social profile pic | App icon (não monogram) |
 | Social post cover | **Lockup** pequeno no canto/rodapé · navy sobre fundo claro (white só sobre navy) · não centralizado massivo |
 | Material Leaders AI Conference | Sub-brand Leaders AI no lugar do monogram VIA · `leaders-ai-conference-logo-navy.png` sobre fundo claro · `leaders-ai-conference-logo.png` (branco) sobre fundo escuro · sem faixa navy só pra segurar a logo |
+| Material AI Solvers | Use a versão do coletivo, da pessoa ou do movimento conforme a seção AI Solvers abaixo. |
 
 Clear space: monogram = X/2 · wordmark = 1X.
 Tamanho mínimo: monogram 16px · wordmark 96px.
 Cor por surface: navy em light · white em dark · scrim navy 60% em foto.
 NUNCA inverter via CSS `filter:invert()` · sempre arquivo dedicado.
+
+### AI Solvers
+
+**AI Solvers** é a marca coletiva. Use **AI Solver** ou **Solver** para uma pessoa. **The Rise of Solvers** é o movimento de Rafael Milagre. Você pode participar sem comprar um curso.
+
+- Preserve a assinatura **O futuro pertence a quem resolve (with AI)**, inclusive os parênteses.
+- Mostre o problema, a solução que entrou na rotina e o que mudou. Pergunte **Quem usou de novo?** Se só houve um teste, descreva o teste. Nunca invente métricas, certificações ou vagas.
+- Use Geist e os SVGs oficiais. Os dois caminhos do **S** formam um traçado visualmente contínuo com cortes em diagonal. Preserve as proporções. Nunca redesenhe o símbolo nem o substitua por uma letra digitada.
+
+| Aplicação | Arquivo em `ai-solvers/` |
+|---|---|
+| Marca coletiva | `ai-solvers.svg` |
+| Identificação de uma pessoa | `ai-solver.svg` |
+| Nome do movimento | `movimento.svg` |
+| Símbolo isolado | `simbolo.svg` |
+| Crédito pessoal de Rafael Milagre | `rafael-milagre.svg` |
+| Assinatura conjunta com a Viver de IA | `viver-de-ia.svg` |
+
+Use a versão navy em fundo claro e a versão branca em fundo navy. As variantes brancas terminam em `-branco.svg` e as pretas em `-preto.svg`. A pasta `ai-solvers/` do kit universal inclui os vetores, `tokens.json` e `guia.md`. As demais aplicações estão no [kit AI Solvers](https://viver-de-ia-ds.vercel.app/ai-solvers/ai-solvers.zip). Consulte a [construção e os exemplos de aplicação](https://viver-de-ia-ds.vercel.app/ai-solvers).
 
 ## 9.5. Email (PRODUÇÃO · à prova de bala)
 
@@ -505,7 +525,7 @@ Para qualquer artefato novo, identifique:
 ## Reference completa
 
 Site vivo (clonável, sempre atual): **https://viver-de-ia-ds.vercel.app**
-Código: **https://github.com/rafaelmilagre7/viver-de-ia-ds** · **quase 100 rotas vivas · 46 componentes de UI + ThemeProvider · 46 API docs Radix-style · dark mode + WCAG AA completos**.
+Código: **https://github.com/viverdeia-builder/viver-de-ia-ds** · **quase 100 rotas vivas · 46 componentes de UI + ThemeProvider · 46 API docs Radix-style · dark mode + WCAG AA completos**.
 
 Brand book: `/foundations/brand-story`, `/foundations/personality`, `/foundations/voice-extended`, `/foundations/logo-usage`
 Theming: `/foundations/theming` (CSS-first · ThemeProvider · createThemeOverride · 3 camadas)
